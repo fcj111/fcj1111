@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>光影小站 - 留言</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="wrap top">
+            <div class="logo">光影小站</div>
+            <nav>
+                <ul class="nav">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="photo.html">相册</a></li>
+                    <li><a href="about.html">关于</a></li>
+                    <li><a class="current" href="contact.html">留言</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <div class="wrap">
+                <h1>留言</h1>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="wrap columns">
+                <form class="form main-text" action="contact.html" method="get">
+                    <div class="row">
+                        <label for="name">称呼 *</label>
+                        <input type="text" id="name" name="name" placeholder="怎么称呼你" required>
+                    </div>
+                    <div class="row">
+                        <label for="email">邮箱 *</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="row">
+                        <label for="topic">留言主题</label>
+                        <select id="topic" name="topic">
+                            <option value="photo">关于照片</option>
+                            <option value="site">关于网站</option>
+                            <option value="other">其他</option>
+                        </select>
+                    </div>
+                    <div class="row">
+                        <label for="msg">留言内容 *</label>
+                        <textarea id="msg" name="msg" placeholder="至少写 5 个字" required></textarea>
+                    </div>
+                    <button type="submit">发送留言</button>
+                </form>
+
+                <aside class="sidebar">
+                    <h3>联系方式</h3>
+                    <ul>
+            
+                    </ul>
+                    <h3 style="margin-top:16px">说明</h3>
+                    <ul>
+                        <li>表单不会真的发送</li>
+                        <li>必填项前面有 * 号</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <p>光影小站 · 冯成杰 · 2026</p>
+            
+    </footer>
+</body>
+</html>
